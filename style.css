@@ -1,0 +1,7 @@
+:root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif;background:#0b1420;color:#eaf1f7;line-height:1.65}
+body{margin:0;background:radial-gradient(ellipse at top right,#193b50 0%,transparent 55%);min-height:100vh}
+main{max-width:740px;margin:auto;padding:clamp(32px,8vw,100px) 24px}
+.eyebrow{color:#7ed8e7;text-transform:uppercase;letter-spacing:.15em;font-size:.85rem;font-weight:700}
+h1{font-size:clamp(2.3rem,6vw,4.2rem);line-height:1.06;letter-spacing:-.045em;margin:.4em 0}
+h2{line-height:1.25;margin-top:2rem}.lead{font-size:1.35rem;color:#c8e7ee}
+a{color:#8ee0ed}nav{display:flex;gap:1.5rem;flex-wrap:wrap;border-top:1px solid #375165;margin-top:2rem;padding-top:1rem}
